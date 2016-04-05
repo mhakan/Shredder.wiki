@@ -1,0 +1,3 @@
+Welcome to the # Shredder wiki!
+It has written in Java with Netbeans.
+Some information will be added...
